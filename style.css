@@ -1,0 +1,16 @@
+
+body { font-family: Arial; margin: 0; background: #ffffff; }
+header {
+    background: #1f1f1f; color: white; padding: 20px; text-align: center;
+}
+nav a {
+    color: white; margin: 10px; text-decoration: none; font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+main { padding: 20px; background: white; margin: 20px; border-radius: 8px; }
+.principal-img { width: 350px; border-radius: 10px; }
+
+table { width: 80%; border-collapse: collapse; margin-top: 20px; }
+table, th, td { border: 1px solid #333; padding: 10px; }
+
+.galeria img { width: 300px; margin: 10px; border-radius: 10px; }
